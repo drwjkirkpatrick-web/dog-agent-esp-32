@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+bin/
+obj/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+.firmware-build/
+
+# Host test/sim outputs
+*.out
+tests/*.log
+sim/*.log
+
+# Arduino / esp-idf
+*.arduino/
+.arduino/
+sketch.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Local config with credentials (device WiFi etc.)
+config_local.h
+secrets.*
