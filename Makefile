@@ -1,6 +1,6 @@
 # Dog Agent ESP-32 — host build (tests + sim). Firmware: scripts/build_firmware.sh
 CXX      ?= g++
-KENNEL   := firmware/dog_agent_esp32/kennel
+KENNEL   := firmware/dog_agent_esp32
 CXXFLAGS := -std=c++11 -O2 -Wall -Wextra -Werror -I$(KENNEL)
 LDFLAGS  ?=
 
